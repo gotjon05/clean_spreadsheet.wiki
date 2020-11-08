@@ -56,3 +56,7 @@ df = pd.read_csv(r'\Users\Admin\Downloads\{}'.format(file))
 
 get username using python
 https://stackoverflow.com/questions/842059/is-there-a-portable-way-to-get-the-current-username-in-python
+
+
+find latest file but i wanted to file the filepath specifically --- Find filepath of latest file in Downloads 
+https://stackoverflow.com/questions/50504315/finding-latest-file-in-a-folder-using-python
