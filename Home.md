@@ -9,6 +9,8 @@ https://github.com/jupyter/notebook/issues/3805
 https://realpython.com/python-data-cleaning-numpy-pandas/
 
 
+https://stackoverflow.com/questions/44462209/how-to-insert-a-variable-value-in-a-string-in-python
+
 
 Possible concerns: Being unable to overwrite excel spreadsheet using df.to_excel
 https://www.youtube.com/watch?v=zwFYdf7GUdc
