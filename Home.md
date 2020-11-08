@@ -8,6 +8,11 @@ ex. df = pd.read_csv(r"C:\Users\nandika\Desktop\homeprices.csv")
 https://github.com/jupyter/notebook/issues/3805
 https://realpython.com/python-data-cleaning-numpy-pandas/
 
+
+
+Possible concerns: Being unable to overwrite excel spreadsheet using df.to_excel
+
+
 ##Excel Side
 
 
