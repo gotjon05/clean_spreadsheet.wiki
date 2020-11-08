@@ -1,5 +1,5 @@
 # Goal of this program: I want the create Excel buttons, Load, Transfer and Clear. Where Load executes a python script that cleans the excel spreadsheet. 
-
+An alternative solution, is a python program that takes an excel spreadsheet, cleans it, and outputs it into a new spreadsheet. 
 
 ## Writing the Script
 **How to read dataset from local computer file  **
