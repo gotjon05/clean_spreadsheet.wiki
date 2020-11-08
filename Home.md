@@ -43,3 +43,9 @@ All the width has be defaulted to 8.11-- i need to change it to at least 20
 
 Dealing with error if columns have already been removed
 https://stackoverflow.com/questions/59116716/df-drop-if-it-exists
+
+
+
+
+file = 'Survey_Responses_Nov_6,_2020.csv'
+df = pd.read_csv(r'\Users\Admin\Downloads\{}'.format(file))
