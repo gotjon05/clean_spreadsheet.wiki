@@ -40,3 +40,6 @@ The permission error was not about overwriting an existing spreadsheet, it was b
 
 All the width has be defaulted to 8.11-- i need to change it to at least 20
 
+
+Dealing with error if columns have already been removed
+https://stackoverflow.com/questions/59116716/df-drop-if-it-exists
