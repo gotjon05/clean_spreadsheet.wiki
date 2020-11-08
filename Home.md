@@ -49,3 +49,8 @@ https://stackoverflow.com/questions/59116716/df-drop-if-it-exists
 
 file = 'Survey_Responses_Nov_6,_2020.csv'
 df = pd.read_csv(r'\Users\Admin\Downloads\{}'.format(file))
+
+
+
+get username using python
+https://stackoverflow.com/questions/842059/is-there-a-portable-way-to-get-the-current-username-in-python
