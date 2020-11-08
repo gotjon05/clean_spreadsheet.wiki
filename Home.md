@@ -36,3 +36,7 @@ Using
 df.to_excel(r'\Users\Admin\Downloads\output.xlsx')
 
 The permission error was not about overwriting an existing spreadsheet, it was becasue the spreadsheet was currently open. Just needs to be closed
+
+
+All the width has be defaulted to 8.11-- i need to change it to at least 20
+
