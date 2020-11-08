@@ -11,7 +11,7 @@ https://realpython.com/python-data-cleaning-numpy-pandas/
 
 
 Possible concerns: Being unable to overwrite excel spreadsheet using df.to_excel
-
+https://www.youtube.com/watch?v=zwFYdf7GUdc
 
 ##Excel Side
 
