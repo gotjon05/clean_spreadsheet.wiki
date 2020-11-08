@@ -34,3 +34,5 @@ https://www.youtube.com/watch?v=dmdolFcS-fI
 Using  
 
 df.to_excel(r'\Users\Admin\Downloads\output.xlsx')
+
+The permission error was not about overwriting an existing spreadsheet, it was becasue the spreadsheet was currently open. Just needs to be closed
