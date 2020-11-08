@@ -12,6 +12,8 @@ https://realpython.com/python-data-cleaning-numpy-pandas/
 **How to execute python script from Excel via VBA. User will click buttons that execute python script. **
 https://docs.xlwings.org/en/stable/vba.html
 
-**Accessing visual basic button **
+**Creating visual basic button **
+
 shortcut = Alt + F11
 https://www.youtube.com/watch?v=JLQ8OuW0FlY
+https://www.youtube.com/watch?v=dmdolFcS-fI
