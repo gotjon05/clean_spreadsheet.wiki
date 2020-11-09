@@ -68,3 +68,4 @@ Remove columns that contain the string "Caption"
 
 to_drop = ['HOME_STREET2', 'HOME_STREET3', 'QUESTION_47','QUESTION_49', 'QUESTION_54', 'QUESTION_56']
 
+https://stackoverflow.com/questions/56754831/drop-columns-if-rows-contain-a-specific-value-in-pandas
