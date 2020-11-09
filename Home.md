@@ -63,3 +63,8 @@ https://stackoverflow.com/questions/50504315/finding-latest-file-in-a-folder-usi
 
 
 Remove columns that contain the string "Caption"
+
+
+
+to_drop = ['HOME_STREET2', 'HOME_STREET3', 'QUESTION_47','QUESTION_49', 'QUESTION_54', 'QUESTION_56']
+
